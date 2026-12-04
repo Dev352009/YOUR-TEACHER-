@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduBook - Online Teacher Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <div class="logo">EduBook<span>.</span></div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#teachers">Teachers</a>
+            <a href="#booking">Book Class</a>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <div>
+            <h1>Learn From The Best Teachers</h1>
+            <p>Choose your favourite teacher and book your online class.</p>
+            <a href="#teachers" class="hero-btn">Find Your Teacher</a>
+        </div>
+    </section>
+
+    <!-- Teachers -->
+    <section class="container" id="teachers">
+
+        <h2>Find Your Perfect Teacher</h2>
+        <p class="subtitle">Choose a subject and select your teacher.</p>
+
+        <div class="filters">
+            <input type="text" id="search" placeholder="Search teacher...">
+
+            
+<select id="subjectFilter">
+    <option value="">All Subjects</option>
+    <option value="Mathematics">Mathematics</option>
+    <option value="Physics">Physics</option>
+    <option value="Chemistry">Chemistry</option>
+    <option value="English">English</option>
+    <option value="Computer Science">Computer Science</option>
+    <option value="C Programming">C Programming</option>
+    <option value="C++">C++</option>
+    <option value="HTML & CSS">HTML & CSS</option>
+    <option value="JavaScript">JavaScript</option>
+    <option value="Biology">Biology</option>
+</select>
+
+        </div>
+
+       
+<div class="teacher-list" id="teacherList">
+
+    <!-- 1. Mathematics -->
+    <div class="teacher-card" data-name="Rahul Sharma" data-subject="Mathematics">
+        <img src="https://i.pravatar.cc/150?img=12" alt="Rahul">
+        <h3>Rahul Sharma</h3>
+        <p>Mathematics Teacher</p>
+        <p>Experience: 5 Years</p>
+        <h4>₹300 / Class</h4>
+        <button onclick="selectTeacher('Rahul Sharma')">Book Teacher</button>
+    </div>
+
+    <!-- 2. Physics -->
+    <div class="teacher-card" data-name="Amit Verma" data-subject="Physics">
+        <img src="https://i.pravatar.cc/150?img=13" alt="Amit">
+        <h3>Amit Verma</h3>
+        <p>Physics Teacher</p>
+        <p>Experience: 6 Years</p>
+        <h4>₹400 / Class</h4>
+        <button onclick="selectTeacher('Amit Verma')">Book Teacher</button>
+    </div>
+
+    <!-- 3. Chemistry -->
+    <div class="teacher-card" data-name="Priya Singh" data-subject="Chemistry">
+        <img src="https://i.pravatar.cc/150?img=47" alt="Priya">
+        <h3>Priya Singh</h3>
+        <p>Chemistry Teacher</p>
+        <p>Experience: 4 Years</p>
+        <h4>₹350 / Class</h4>
+        <button onclick="selectTeacher('Priya Singh')">Book Teacher</button>
+    </div>
+
+    <!-- 4. English -->
+    <div class="teacher-card" data-name="Neha Gupta" data-subject="English">
+        <img src="https://i.pravatar.cc/150?img=44" alt="Neha">
+        <h3>Neha Gupta</h3>
+        <p>English Teacher</p>
+        <p>Experience: 5 Years</p>
+        <h4>₹300 / Class</h4>
+        <button onclick="selectTeacher('Neha Gupta')">Book Teacher</button>
+    </div>
+
+    <!-- 5. Computer Science -->
+    <div class="teacher-card" data-name="Vikash Kumar" data-subject="Computer Science">
+        <img src="https://i.pravatar.cc/150?img=11" alt="Vikash">
+        <h3>Vikash Kumar</h3>
+        <p>Computer Science Teacher</p>
+        <p>Experience: 7 Years</p>
+        <h4>₹500 / Class</h4>
+        <button onclick="selectTeacher('Vikash Kumar')">Book Teacher</button>
+    </div>
+
+    <!-- 6. C Programming -->
+    <div class="teacher-card" data-name="Rohit Mehta" data-subject="C Programming">
+        <img src="https://i.pravatar.cc/150?img=14" alt="Rohit">
+        <h3>Rohit Mehta</h3>
+        <p>C Programming Teacher</p>
+        <p>Experience: 4 Years</p>
+        <h4>₹400 / Class</h4>
+        <button onclick="selectTeacher('Rohit Mehta')">Book Teacher</button>
+    </div>
+
+    <!-- 7. C++ -->
+    <div class="teacher-card" data-name="Karan Patel" data-subject="C++">
+        <img src="https://i.pravatar.cc/150?img=15" alt="Karan">
+        <h3>Karan Patel</h3>
+        <p>C++ Teacher</p>
+        <p>Experience: 3 Years</p>
+        <h4>₹350 / Class</h4>
+        <button onclick="selectTeacher('Karan Patel')">Book Teacher</button>
+    </div>
+
+    <!-- 8. HTML & CSS -->
+    <div class="teacher-card" data-name="Anjali Mehta" data-subject="HTML & CSS">
+        <img src="https://i.pravatar.cc/150?img=45" alt="Anjali">
+        <h3>Anjali Mehta</h3>
+        <p>HTML & CSS Teacher</p>
+        <p>Experience: 4 Years</p>
+        <h4>₹300 / Class</h4>
+        <button onclick="selectTeacher('Anjali Mehta')">Book Teacher</button>
+    </div>
+
+    <!-- 9. JavaScript -->
+    <div class="teacher-card" data-name="Sandeep Joshi" data-subject="JavaScript">
+        <img src="https://i.pravatar.cc/150?img=60" alt="Sandeep">
+        <h3>Sandeep Joshi</h3>
+        <p>JavaScript Teacher</p>
+        <p>Experience: 5 Years</p>
+        <h4>₹450 / Class</h4>
+        <button onclick="selectTeacher('Sandeep Joshi')">Book Teacher</button>
+    </div>
+
+    <!-- 10. Biology -->
+    <div class="teacher-card" data-name="Pooja Sharma" data-subject="Biology">
+        <img src="https://i.pravatar.cc/150?img=49" alt="Pooja">
+        <h3>Pooja Sharma</h3>
+        <p>Biology Teacher</p>
+        <p>Experience: 6 Years</p>
+        <h4>₹400 / Class</h4>
+        <button onclick="selectTeacher('Pooja Sharma')">Book Teacher</button>
+    </div>
+
+</div>
+
+    </section>
+
+    <!-- Booking Form -->
+    <section class="container booking-section" id="booking">
+
+        <h2>Book Your Online Class</h2>
+        <p class="subtitle">Fill in your details to request a class.</p>
+
+        <form id="bookingForm">
+
+            <label>Student Name</label>
+            <input type="text" id="studentName" required>
+
+            <label>Email Address</label>
+            <input type="email" id="email" required>
+
+            <label>Select Teacher</label>
+            <select id="teacher" required>
+                <option value="">Choose Teacher</option>
+                <option>Rahul Sharma</option>
+                <option>Amit Verma</option>
+                <option>Priya Singh</option>
+                <option>Neha Gupta</option>
+                <option>Anjali Mehta</option>
+            </select>
+
+            <label>Subject</label>
+            <input type="text" id="subject" readonly required>
+
+            <label>Class Date</label>
+            <input type="date" id="date" required>
+
+            <label>Class Time</label>
+            <select id="time" required>
+                <option value="">Choose Time</option>
+                <option>10:00 AM</option>
+                <option>11:00 AM</option>
+                <option>02:00 PM</option>
+                <option>04:00 PM</option>
+                <option>06:00 PM</option>
+                <option>08:00 PM</option>
+            </select>
+
+            <label>Class Fee</label>
+            <input type="text" id="fee" readonly>
+
+            <button type="submit">Confirm Booking</button>
+
+        </form>
+
+        <div id="confirmation"></div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h3>EduBook.</h3>
+        <p>Making Online Learning Easy For Everyone.</p>
+        <p>© 2026 EduBook. All Rights Reserved.</p>
+        <p>Created By ❤️ Mahesh Kumawat</p>
+        <p>Created By ❤️ Yash Mali</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
